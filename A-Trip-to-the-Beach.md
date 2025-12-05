@@ -1,7 +1,7 @@
 
 <img width="1024" height="1024" alt="dd732f62-dc31-479e-b850-e33696cae07c" src="https://github.com/user-attachments/assets/c6fb7550-f98a-484f-9f7f-9eb4368b0f22" />
 
-https://weread.qq.com/web/reader/6b8320907187eb7f6b8289ake4d32d5015e4da3b7fbb1fa[text](url)
+https://weread.qq.com/web/reader/6b8320907187eb7f6b8289ake4d32d5015e4da3b7fbb1fa
 
 Marie loved the beach. 
 It was her favorite place in the entire world.
@@ -190,7 +190,7 @@ Marie looked very pale and very tired, but she could not stop smiling. The baby 
 
 “Oh, children,” Marie sighed with a smile.
 
-#Summary
+## **Summary**
 
 Marie is a woman who just loves the beach, and in fact, it is her favorite place to be in the whole world. When Marie was late in her pregnancy with her third child,she worried that going to the beach would be too difficult a task when considering her two young children and how tired she was with her pregnancy.
 
