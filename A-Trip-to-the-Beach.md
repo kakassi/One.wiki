@@ -188,4 +188,12 @@ Marie looked very pale and very tired, but she could not stop smiling. The baby 
 
 “Oh, children,” Marie sighed with a smile.
 
+Summary
 
+Marie is a woman who just loves the beach, and in fact, it is her favorite place to be in the whole world. When Marie was late in her pregnancy with her third child,she worried that going to the beach would be too difficult a task when considering her two young children and how tired she was with her pregnancy.
+
+Despite Marie's fears, she and her husband set off to the beach on spring break for a five day vacation with their two children, Trevor, who was eight, and Kitty, who was only five.
+
+After a very long drive, Marie and her family arrived at the beach. Marie was so exhausted that she took a nap while her husband John took the kids to the beach.The next day, Marie was able to spend much more time at the beach, and she had a wonderful time playing with her children.
+
+After lunch, Marie suddenly went into labor and was rushed to the hospital by an altruistic local man named Charlie. After a long and arduous labor, Marie bore a son who she named—Charlie Beach!
