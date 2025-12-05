@@ -46,3 +46,47 @@ Kitty was an outdoor girl, while Trevor liked both but preferred things like vid
 Was he ever resentful that she quit her job to raise the kids? 
 He always seemed grateful when he came home to a clean house full of happy children and a good home-cooked meal, so Marie tried not to worry too much.
 
+
+“How many red cars have you counted?” Marie asked after a while.
+“Eleventy-twelve,” Trevor said confidently.
+“Even I know that's not a real number!” cried Kitty.
+“I counted five.”
+“There were more than five,” Trevor insisted. 
+“You're just saying that 'cause you're five years old.”
+
+“Am not,” Kitty protested, but secretly it was true. Five was her favorite number.“Children, don't fight, please,” Marie admonished. 
+
+She could feel a headache coming on, and they still had a long way to ride. She fished in her bag for a couple of action figures and handed them to Kitty in the back seat.
+ 
+“Why don't you play with those? Give one to Trevor.”
+
+
+The action figures kept the children occupied for a long time. They fell asleep again after that, and it was lunchtime when they arrived at the beach. Check-in at the hotel was not until 3:00 PM, so they went to a sea food restaurant to eat lunch together. 
+
+Marie ordered shrimp scampi, hoping it would not upset her stomach. 
+The kids wanted fish sticks and french fries, while John opted for surf and turf.
+
+
+Finally, it was time to check in to the hotel. The hotel lobby was spacious and airy with many potted plants and lots of sunshine. 
+The weather was mild and all the windows were open. The lady at the desk smiled a lot. 
+She had dark brown hair pulled into a tight bun at the back of her head and she wore bright red lipstick. 
+Then they took their luggage to the room, which looked out over the oceanfront, and changed their clothes. 
+
+There was still time to go to the beach!
+
+“Wait, children, you need to put on sunscreen,” Marie said as Trevor and Kitty ran for the door. “You don't want to get sunburned! John, you help Trevor and I'll help Kitty.” Marie took her daughter's hand and began applying sunscreen to her hands, instructing her where and how to rub it in.
+
+No one wanted to be at the beach more than Marie, but by the time the children were ready to go to the water she was exhausted!
+
+“John, you all go ahead.I'm going to lay down for a while. I will catch up with you later.”
+
+Once everyone was gone, Marie sat on the edge of the bed in her pink bikini patting her tummy. 
+She was excited for their third child, but this baby was wearing her out! 
+
+She felt tired often these days. Her feet hurt, it was hard to eat because her appetite was irregular, and sometimes it was even hard to walk! 
+She would be glad when this baby decided it was time to come out. 
+For now, she would have to be content with taking a nap before she could enjoy the beach.
+
+Marie laid down and fell asleep almost immediately.
+
+
