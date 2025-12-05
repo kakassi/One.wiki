@@ -89,4 +89,103 @@ For now, she would have to be content with taking a nap before she could enjoy t
 
 Marie laid down and fell asleep almost immediately.
 
+She woke an hour later, sat up with a little bit of a struggle and stretched. 
+The sun was still out! She struggled to get to her feet too, but she made it. 
+Marie looked at herself in the full-length mirror in the bathroom and smiled. 
+Some women did not like how they looked while carrying a child, but Marie thought she looked perfect. 
+She put her hair in a ponytail and made her way down to the beach.
+
+John had rented an umbrella and the kids were playing with some new friends.
+Trevor was keen on making the best sandcastle on the beach and the other children had special buckets for making sandcastle shapes. 
+Kitty was helping because she liked to do whatever Trevor was doing. 
+John was sitting under the umbrella and watching the children, but when he saw Marie coming he stood up and took her hand and kissed her hello.
+
+“How was your nap?” he asked.
+“Really nice,” she panted, out of breath from the short walk down to the beach.
+“I'll be happy to have energy again once the baby is born!”
+
+Marie walked the rest of the way down the sand to the water. 
+She inhaled deeply,relishing the sweet, salty breeze whipping her curly black hair around, and the tangy smell of coconut tanning oil someone was using nearby. 
+She curled her toes in the wet sand and closed her eyes to listen to the waves crashing. 
+Right as a wave broke and washed over her feet she felt the baby kick, her eyes opened and she laughed, pressing her palm to the spot on her tummy. 
+Even though she was tired, Marie felt content as she stood with her feet in the surf, looking at the sunset, and hearing the waves crash and her children laughing behind her.
+
+They came back to the beach right after breakfast the next day. Everyone put on lots of sun block and Marie took a little nap under their umbrella while John played Frisbee with the kids. They ate lunch on the beach: peanut butter sandwiches, cold water and cold apples from a cooler full of ice. Marie went swimming with Trevor, but Kitty wasn't allowed yet because she was too small.Kitty cried until John started hunting for seashells with her and then she forgot all about swimming. Marie and Trevor swam past the breakers, where it was easy to just float on the waves like a seagull. Trevor started a splash fight, which Marie won because she was the queen of splash fights!
+
+After another sandwich and some rest, the whole family decided to go for a walk on the beach.Marie walked arm-in-arm with John as the kids ran ahead,shrieking and splashing each other and throwing fistfuls of sand until John told them to cut it out.
+
+About twenty minutes in to the walk, Marie's stomach started to feel strange. It felt tight and it was painful! She stopped walking and grabbed John's hand. “I think the baby is coming!” she gasped.“Kids, follow me!” John said. He easily lifted Marie in his arms and began carrying her up the beach. “My wife is having a baby!” he announced to no one in particular.
+
+“Our little sister is coming!” cried Kitty.
+“Our little brother is coming!” cried Trevor.
+“Can someone help us? We're about a mile away from our car! I have to get my wife to a hospital!” John cried.
+“I'm parked close by, let me give you a ride,” offered an older gentleman wearing a colorful Hawaiian shirt.John considered him, then considered his wife, then nodded. “All right, thank you, yes, we'd be much obliged,” he said. “Come on, children.”
+
+“Daddy we're not supposed to talk to strangers,” Trevor reminded John dutifully. “And never, ever get in a stranger's car!”
+
+“That's right,” Kitty piped up.
+“You're right, kids, this is a very unusual decision,” John agreed. “But it's okay because Mommy and I are both here. It'll be okay. Just never do it by yourselves, okay?”
+
+“Is Mommy going to have the baby in the car?” Kitty wondered aloud.“Probably not,” the man in the colorful shirt said to her. “What's your name,kid?”
+
+“...Kitty,” she said shyly.
+
+“Hiya Kitty, you can call me Charlie. And what's your name, fella?” he said to Trevor.
+
+“Trevor,” he said sullenly. “Why are you driving us to the hospital?”
+
+“Well, my own wife was in a similar situation,” Charlie explained. “We were on this very same beach in fact, over thirty years ago, when she started having our first child!”
+
+“Was it a boy or a girl?” Kitty wanted to know.
+
+“A boy,” Charlie said. “We named him Samuel, but everyone calls him Sammy to this day.”
+
+They reached Charlie's car, which was an old green station wagon. 
+
+John and Marie and Kitty got in the backseat while Trevor got to ride shotgun.
+
+“Charlie, hurry!” John urged.
+
+“I'm hurrying!” Charlie cried. “There's a lot of traffic today. Darn tourists...”
+
+“Hey! We're tourists,” Trevor reminded him.
+
+Marie was clinging tightly to John the whole time. When they got to the hospital,she was in a lot of pain and could not walk at all. They rushed her in and John followed while Trevor and Kitty waited with Charlie. 
+
+Charlie didn't mind waiting and keeping an eye on the kids. There were some puzzles and little toys for kids in the waiting room which kept Trevor and Kitty occupied for a while, but everyone was very excited about the new baby. 
+
+Trevor kept running across the waiting room and asking the nurse if they could see their baby brother yet.
+
+“Or sister!” Kitty added every time.
+
+It took a long, long time. Charlie got some snacks from the cafeteria because it was dinner time, and Trevor and Kitty got a kick out of eating chips and candy bars for dinner. 
+
+The kids fell asleep not long after that, because it had been a long,exciting day!
+
+Around midnight, the nurse woke them up and she led Charlie, Trevor, and Kitty through the hospital to the room where their mom was staying.
+
+Marie looked very pale and very tired, but she could not stop smiling. The baby was in her arms, swaddled in a soft white blanket. “Children, come meet your new baby brother,” Marie told them.
+
+“I told you!” Trevor cried triumphantly. Kitty did not seem disappointed as she scurried over and hopped up on the bed beside her mother to look curiously at the red-faced infant.“He's so cute,” Kitty cooed.“I'm going to teach him how to play video games,” said Trevor.
+
+“Charlie, I can't thank you enough for all your help today,” said John. The men shook hands.“It was my pleasure. You have a lovely family, John. I enjoyed my time with the kids! Reminds me of when I had little ones of my own.”
+
+“What's his name?” Kitty asked.
+
+“His name is Charlie,” Marie said with a grin.
+
+“You're teasing me!” Charlie exclaimed.
+
+“Not at all,” Marie answered. “John wanted to call him Ernest if he was a boy,but I thought Charlie was a much better fit.”
+
+“That's mighty sweet of you, ma'am,” Charlie said bashfully.
+
+“If it weren't for you, Charlie might have been born in the sand!” John laughed.“In fact, we're calling his middle name Beach. Charlie Beach.”
+
+“That's a silly name,” Kitty observed.
+
+“Kitty is a silly name,” Trevor observed.
+
+“Oh, children,” Marie sighed with a smile.
+
 
