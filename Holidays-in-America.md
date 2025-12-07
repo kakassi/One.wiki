@@ -34,3 +34,19 @@ In popular culture, Saint Patrick's Day has lost much of its religious meaning, 
 
 Some non-Christian people celebrate Easter Sunday simply because holidays are fun! Easter is a traditional time to have a big dinner with the family or sometimes with extended family. A classic Easter dinner might be ham, served with vegetables and bread on the side. Small children are given toys and candy as symbols of the bounty and fertility of springtime.
 
+Other symbols of spring, like rabbits, are also associated with Easter Sunday.Chocolate in the shape of rabbits and marshmallows shaped like baby birds are also consumed. There is a myth that on Easter Sunday, the Easter bunny brings the gifts of toys and candy to the children. Though today, Easter is a predominantly Christian holiday, it also has interesting elements of old Pagan celebrations of nature and springtime. It is one of two very important holidays in the United States like that.
+
+It is one of two very important holidays in the United States like that.
+
+At the beginning of July, we celebrate Independence Day. Independence Day is a public holiday on the fourth of July which commemorates the signing of the document that declared the United States' independence from Great Britain.Traditionally, we set off fireworks at night to celebrate, and some communities have big, impressive displays of fireworks for everyone to watch. 
+
+ When I was growing up, a family friend used to have a huge party every year for Independence Day, and I remember that it was always lots of fun. Dozens of people came and went all day long. Everyone brought food to share, and they made barbecue on a charcoal grill. Barbecues are a popular way to celebrate Independence Day. 
+
+My favorite part of those parties was always the squirt gunfights! They would set up a small plastic kiddie pool full of water, leave a bunch of toy squirt guns there, and my friends and I would have epic battles in the hot July sun until we were all soaking wet. Sometimes the battles would last until twilight, and then we would be called away to watch the fireworks. We could see big fireworks from the back yard, so everyone would gather in the back to watch the big community display from far away. Then we would all move to the front yard, where they would set off a bunch of smaller fireworks in the driveway. 
+
+I haven't been to that party in years, but I would bet it still happens!
+
+In September, we have another public holiday called Labor Day which is supposed to commemorate the contributions of the Labor Movement which helped establish workers' rights in the United States.This was a very important movement, but I doubt many Americans know what Labor Day is supposed to celebrate!
+
+At the end of October, we celebrate Halloween on the last day of the month. Halloween is a blend of various religious traditions that has become, like most other major holidays in the United States, simplified by its popularity. It is not a public holiday.Halloween is meant to celebrate the memory of people who have passed on, but I think it has lost that meaning for most people. 
+
