@@ -1,0 +1,28 @@
+American holidays are strange to me. I was born and raised on the East Coast in America. I have lived through these holidays all of my life, and with each year I only see them as stranger and stranger. Some of our holidays have special religious meaning, but some of them do not. All of them are associated with interesting traditions.
+
+It all starts on the first of January: New Year’s Day. It is a public holiday, which means that most businesses and offices will be closed for the whole day. Some people call the 1st of January, “National Hangover Day,” because it is traditional to drink too much on the 31st of December: New Year's Eve. 
+
+I wonder why someone would want to start the New Year feeling sick. New Year's Day is special to me because I really like the idea of an official date to start over or begin working to achieve a goal. I like new beginnings. New Year's Day did not mean much to me when I was growing up, but now that I'm older, I understand better the healing power of a formal new beginning. 
+
+When we make mistakes as children, maybe we get yelled at by our parents, or we get a time-out, but then the mistake is over and done with.We move on quickly. 
+
+As adults, when we make mistakes they tend to be big mistakes that follow us around for a long time. New Year's Day, gives us a chance to wipe the slate clean. Even if we are still dealing with the consequences of our mistakes, we can try to forgive ourselves and leave the regret behind in the old year.
+
+Martin Luther King Jr. Day is celebrated on the third Monday in January. It is also a public holiday, so many offices are closed. This day honors a black activist from the 1960s who helped peacefully advance the causes of civil rights and racial equality in the United States. Despite the cultural significance of the person the day celebrates, this holiday is not as popular as many of the others in this country.
+
+Valentine's Day is celebrated on the 14th of February.It is not a public holiday,which means that offices and businesses do not close, but Valentine's Day is a pretty big part of American culture.It is a special day set aside for romantic couples to celebrate one another and offer displays of love and affection.Traditional Valentine's Day gifts are flowers, cards, candy (especially chocolate),and sometimes jewelry or stuffed animals. 
+
+Many couples arrange a special date on Valentine's Day and have dinner at a fancy restaurant. When I was a kid, we used to exchange Valentine’s cards at school, but we were not allowed to just bring a Valentine’s card for someone we had a crush on. We had to bring cards for everyone in the class so that no one felt left out. 
+
+Some people would also bring in candy which was very exciting! Now that I'm older, I think Valentine's Day is a bit silly because I think we should show our love and affection to the people we care about every day of the year. Other people don't like Valentine's Day because it makes people who are single feel left out. Even when I am single on Valentine's Day (which I am right now!), I like the holiday because I like to feel festive. 
+
+Last year, I took myself out to a fancy dinner on Valentine's Day. It was probably the best Valentine's Day I've ever had.
+
+President's Day is celebrated on the third Monday in February. Even though it is a public holiday and we get the day off, it is not as culturally significant as some of the other holidays. This day commemorates the first president of the United States, George Washington, and other influential presidents from our history.
+
+On the 17th of March we celebrate Saint Patrick's Day. Originally, Saint Patrick's Day was one of the Catholic feast days which recognize various saints within the Catholic religion and commemorate their contributions. 
+
+However, in the present day Saint Patrick's Day is also celebrated by people who are not Catholic as a day for people to wear the color green, eat and drink green-colored food, and celebrate Irish heritage (Saint Patrick is the patron saint of Ireland).
+
+
+
