@@ -24,5 +24,13 @@ On the 17th of March we celebrate Saint Patrick's Day. Originally, Saint Patrick
 
 However, in the present day Saint Patrick's Day is also celebrated by people who are not Catholic as a day for people to wear the color green, eat and drink green-colored food, and celebrate Irish heritage (Saint Patrick is the patron saint of Ireland).
 
+Many people also drink alcohol on Saint Patrick's Day. There is a tradition that if a person is not wearing green on Saint Patrick's Day, you are supposed to pinch them. There are also legends about tiny mythical creatures called leprechauns, which resemble fairies, and if you catch a leprechaun it has to give you a pot of gold. 
 
+When I was very young, we set up a “leprechaun trap” at school! The next morning, we came in and there was no gold, but there was a set of tiny green footprints leading away from the trap - the “leprechaun” had escaped!
+
+In In late March or early April we celebrate Easter Sunday which is another holiday rooted in religious tradition. 
+
+In popular culture, Saint Patrick's Day has lost much of its religious meaning, but Easter is still mostly a religious holiday.Many Christian people go to church on Easter Sunday regardless of what denomination they are. 
+
+Some non-Christian people celebrate Easter Sunday simply because holidays are fun! Easter is a traditional time to have a big dinner with the family or sometimes with extended family. A classic Easter dinner might be ham, served with vegetables and bread on the side. Small children are given toys and candy as symbols of the bounty and fertility of springtime.
 
